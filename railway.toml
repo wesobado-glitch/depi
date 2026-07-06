@@ -1,0 +1,12 @@
+[build]
+# Use the root Dockerfile for the API service
+dockerfilePath = "Dockerfile"
+
+[deploy]
+# Railway health checks
+healthcheckPath = "/"
+healthcheckTimeout = 300
+# Restart policy
+restartPolicyType = "ON_FAILURE"
+restartPolicyMaxRetries = 5
+# Start command (can be overridden — the Dockerfile CMD is the default)
